@@ -1,0 +1,2 @@
+[video production company](http://musicentertainment.buzznet.com/user/journal/22195450/life-really-imitate-art/) - You should partner with a video production company that can use creative techniques and quality production strategies that create a product with which you’ll be pleased. Make sure that they pay attention to detail, approach your project thoughtfully, and establish effective communications with you.
+
